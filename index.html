@@ -7,7 +7,7 @@
 <title>Jiayi Su — Selected Works</title>
 <meta name="description" content="A pop-up book of five projects by Jiayi Su. Interactive objects, games, and spaces.">
 <link rel="icon" type="image/svg+xml" href="mark.svg">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=leaves1">
 </head>
 <body data-view="cover" data-theme="iris">
 <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
@@ -28,10 +28,10 @@
 <div id="atlas">
 <div id="cast"></div>
 <div id="hinge" aria-hidden="true">
-<div id="right" class="leaf"><div class="fabric"></div><div class="tabset"><b></b><b></b><b></b><b></b><b></b></div><div class="block"></div><div class="inside"><div class="engrave"><span>Selected Works</span><span>Jiayi Su</span></div></div><div class="ribbon"></div></div>
+<div id="right" class="leaf"><div class="fabric"></div><div class="tabset"><b></b><b></b><b></b><b></b><b></b></div><div class="block"></div><div class="inside"></div><div class="ribbon"></div></div>
 <div class="turner" id="leaf1"></div><div class="turner" id="leaf2"></div><div class="turner" id="leaf3"></div>
 <div id="left" class="leaf"><div class="fabric"></div><div class="block"></div>
-<div class="inside"><div class="engrave"><span>Pop-up edition</span><span>Contents</span></div></div>
+<div class="inside"></div>
 <div id="front">
 <div class="stamp"><span>Jiayi Su</span><span>Design Media Arts</span></div>
 <div class="emboss"><span>Portfolio</span></div>
@@ -41,21 +41,22 @@
 </div>
 <button id="tapCover" aria-label="Open Jiayi’s pop-up book" tabindex="-1"></button>
 
-<div id="paperStage" aria-label="Choose a project">
-<div class="paperScenery" aria-hidden="true">
- <div class="printRoute">
- <svg viewBox="0 0 800 520" fill="none" aria-hidden="true">
-  <path d="M36 440 Q60 411 137 397 C330 367 61 228 203 225 S353 439 498 342 S605 185 695 252 C748 287 613 400 535 414 S458 354 565 379 Q621 394 755 441" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="2.4 5.2"/>
-  <path d="M87 248q-22-36-36 0q14 36 36 0Q109 212 122 248Q109 284 87 248Z" stroke="currentColor" stroke-width="1.8" transform="rotate(-34 88 248)"/>
-  <path d="M690 106a24 24 0 1 1 0 47a24 24 0 1 1 0-47M657 129h66m-33-34v68m-24-56 47 45m1-45-48 45" stroke="currentColor" stroke-width="1.4"/>
- </svg></div>
- <div class="accordion"><div class="wing wing-a"></div><div class="wing wing-b"></div><div class="gate"><b></b><b></b><b></b><b></b><b></b><b></b></div></div>
- <span class="point sp1"></span><span class="point sp2"></span><span class="point sp3"></span>
- <svg class="paperMark" viewBox="0 0 102 102"><use href="#daisy"/></svg>
+<div id="paperStage" role="region" aria-label="Project book" aria-roledescription="carousel" inert>
+  <div id="spread"></div>
+  <div id="fold" aria-hidden="true" inert></div>
+  <div id="bookmarks" role="group" aria-label="Jump to project"></div>
 </div>
 </div>
+<div id="legend" inert>
+  <button id="shut"><svg><use href="#bookicon"/></svg>Close book</button>
+  <div class="folioNav">
+    <button id="earlier" aria-label="Previous project"><svg viewBox="0 0 32 20" aria-hidden="true"><path d="M12 2 3 10l9 8M3 10h26"/></svg></button>
+    <span id="counter" aria-hidden="true">01 / 05</span>
+    <button id="later" aria-label="Next project"><svg viewBox="0 0 32 20" aria-hidden="true"><path d="M20 2l9 8-9 8M29 10H3"/></svg></button>
+  </div>
+  <span class="gesture"><span>Drag</span> to turn</span>
+  <span id="announce" class="srOnly" aria-live="polite" aria-atomic="true"></span>
 </div>
-<div id="shortIndex" aria-label="Project titles"></div><div id="legend"><button id="shut"><svg><use href="#bookicon"/></svg>Close book</button><div class="live" aria-live="polite" id="label"></div><button id="list">Project index</button></div>
 </section>
 <section id="indexPage" hidden>
 <div class="indexHead"><h2>Index<i> (05)</i></h2><span>Selected Works</span></div>
@@ -79,6 +80,6 @@
 <div class="zoomTools"><button id="less" aria-label="Zoom out">−</button><button id="fit" aria-label="Fit page">Fit</button><button id="more" aria-label="Zoom in">+</button></div><button id="nextWork">Next project</button></footer>
 </div></dialog>
 <script src="sources.js"></script>
-<script src="main.js"></script>
+<script src="main.js?v=leaves1"></script>
 <script type="module" src="sculpture.js"></script>
 </body></html>
